@@ -1,0 +1,7 @@
+{
+  "name": "smartparrot-nest-auth",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "packages/smartparrot-nest-auth/src",
+  "tags": ["scope:smartparrot", "type:backend", "tech:nest"]
+}

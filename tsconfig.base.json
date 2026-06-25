@@ -16,6 +16,18 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@org/source"]
+    "customConditions": ["@smartparrot/source"],
+    "paths": {
+      "@smartparrot/smartparrot-ui": ["packages/smartparrot-ui/src/index.ts"],
+      "@smartparrot/smartparrot-ui/*": ["packages/smartparrot-ui/*"],
+      "@smartparrot/polysplit-data-access": ["packages/polysplit-data-access/src/index.ts"],
+      "@smartparrot/polysplit-data-access/*": ["packages/polysplit-data-access/*"],
+      "@smartparrot/polysplit-ui": ["packages/polysplit-ui/src/index.ts"],
+      "@smartparrot/polysplit-ui/*": ["packages/polysplit-ui/*"],
+      "@smartparrot/polysplit-shared-types": ["packages/polysplit-shared-types/src/index.ts"],
+      "@smartparrot/polysplit-shared-types/*": ["packages/polysplit-shared-types/*"],
+      "@smartparrot/smartparrot-nest-auth": ["packages/smartparrot-nest-auth/src/index.ts"],
+      "@smartparrot/smartparrot-nest-auth/*": ["packages/smartparrot-nest-auth/*"]
+    }
   }
 }

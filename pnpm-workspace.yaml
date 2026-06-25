@@ -1,2 +1,5 @@
 packages:
   - 'packages/*'
+  - 'apps/*'
+  - 'polysplit-backend'
+  - 'polysplit-backend-e2e'

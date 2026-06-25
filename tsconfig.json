@@ -2,5 +2,27 @@
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
-  "references": []
+  "references": [
+    {
+      "path": "./apps/polysplit-frontend"
+    },
+    {
+      "path": "./packages/polysplit-shared-types"
+    },
+    {
+      "path": "./packages/polysplit-ui"
+    },
+    {
+      "path": "./packages/polysplit-data-access"
+    },
+    {
+      "path": "./packages/smartparrot-ui"
+    },
+    {
+      "path": "./polysplit-backend-e2e"
+    },
+    {
+      "path": "./polysplit-backend"
+    }
+  ]
 }

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "smartparrot";
+  default: true;
+  color-scheme: light;
+
+  --color-primary:           oklch(48% 0.15 240);   /* logo blue    */
+  --color-primary-content:   oklch(98% 0.00 0);
+
+  --color-secondary:         oklch(65% 0.18 55);    /* logo orange  */
+  --color-secondary-content: oklch(98% 0.00 0);
+
+  --color-accent:            oklch(95% 0.02 80);    /* logo cream   */
+  --color-accent-content:    oklch(27% 0.08 240);
+
+  --color-neutral:           oklch(27% 0.08 240);   /* dark navy    */
+  --color-neutral-content:   oklch(98% 0.00 0);
+
+  --color-base-100:          oklch(100% 0.00 0);
+  --color-base-200:          oklch(95% 0.02 80);
+  --color-base-300:          oklch(90% 0.02 80);
+  --color-base-content:      oklch(27% 0.08 240);
+}
